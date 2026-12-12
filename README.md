@@ -14,8 +14,8 @@ The fitted pipelines, evaluation metrics, fairness diagnostics, learning curves,
 Clone the repository and enter the project directory:
 
 ```powershell
-git clone <your-repository-url>
-cd restored_project
+git clone https://github.com/punitgauttam/Python-capstone.git
+cd Python-capstone
 ```
 
 Create and activate a virtual environment if desired, then install the dependencies:
